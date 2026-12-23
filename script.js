@@ -39,6 +39,8 @@ document.querySelectorAll("main section[id]").forEach((s) => navObserver.observe
 
 // Live GitHub repositories
 const GITHUB_USER = "KodaliNavya-dev";
+// Repositories never shown in the list (lowercase names)
+const HIDDEN_REPOS = ["portfolio", "technicalbatch2"];
 const reposEl = document.getElementById("repos");
 
 function timeAgo(dateStr) {
@@ -63,7 +65,7 @@ async function loadRepos() {
     const res = await fetch(`https://api.github.com/users/${GITHUB_USER}/repos?sort=pushed&per_page=20`);
     if (!res.ok) throw new Error(res.status);
     const repos = (await res.json())
-      .filter((r) => !r.fork && r.name.toLowerCase() !== "portfolio")
+      .filter((r) => !r.fork && !HIDDEN_REPOS.includes(r.name.toLowerCase()))
       .slice(0, 6);
 
     if (!repos.length) {
