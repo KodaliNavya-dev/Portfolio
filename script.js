@@ -1,9 +1,8 @@
-// Theme toggle: follows the system setting until the visitor picks one
+// Theme toggle: dark by default until the visitor picks one
 const root = document.documentElement;
-const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
 
 function currentTheme() {
-  return root.getAttribute("data-theme") || (systemDark.matches ? "dark" : "light");
+  return root.getAttribute("data-theme") || "dark";
 }
 root.setAttribute("data-theme", currentTheme());
 
