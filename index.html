@@ -4,84 +4,209 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Navya Kodali — Developer</title>
-  <meta name="description" content="Navya Kodali — Developer with a focus on AI and Machine Learning.">
+  <meta name="description" content="Navya Kodali — Developer at Doctus Business Solutions, working with Python, Generative AI and Machine Learning.">
+  <meta property="og:title" content="Navya Kodali — Developer">
+  <meta property="og:description" content="Developer working with Python, Generative AI and Machine Learning.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231e3a5f'/><text x='16' y='21' font-family='Arial' font-size='13' font-weight='700' fill='white' text-anchor='middle'>NK</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
 </head>
 <body>
-  <main>
-    <header class="intro">
-      <h1>Navya Kodali</h1>
-      <p class="role">Developer at Doctus Business Solutions</p>
-      <p class="bio">
-        Computer Science graduate specialising in AI &amp; Machine Learning.
-        I build practical software and enjoy working with generative AI,
-        large language models and Python.
-      </p>
-      <nav class="links">
-        <a href="mailto:kodalinavya2005@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/kodali-navya" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/KodaliNavya-dev" target="_blank" rel="noopener">GitHub</a>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Navya Kodali</a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </header>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
 
-    <section>
-      <h2>Experience</h2>
-      <ul class="list">
-        <li>
-          <div class="row"><strong>Developer</strong><span class="date">Present</span></div>
-          <p class="meta">Doctus Business Solutions</p>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="status"><span class="dot"></span>Developer at Doctus Business Solutions</p>
+        <h1>Hi, I'm Navya Kodali.</h1>
+        <p class="lead">
+          I build software with Python and generative AI, from LLM-powered
+          assistants to machine learning models that solve everyday problems.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Get in touch</a>
+          <a class="btn btn-ghost" href="#projects">View projects</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/kodali-navya" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a href="https://github.com/KodaliNavya-dev" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+          </a>
+          <a href="mailto:kodalinavya2005@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-avatar" aria-hidden="true">NK</div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section container reveal">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <p>
+          I'm a Computer Science graduate specialising in Artificial Intelligence
+          and Machine Learning, now working as a Developer at Doctus Business Solutions.
+          Through three internships I've worked on prompt engineering, deployed
+          generative AI apps on IBM Cloud, and built machine learning pipelines in Python.
+          I like turning new technology into tools people actually use.
+        </p>
+        <ul class="facts">
+          <li><span>Role</span>Developer</li>
+          <li><span>Focus</span>Generative AI &amp; ML</li>
+          <li><span>Degree</span>B.Tech CSE (AI &amp; ML)</li>
+          <li><span>Based in</span>India</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container reveal">
+      <h2 class="section-title">Experience</h2>
+      <ol class="timeline">
+        <li class="current">
+          <div class="tl-head">
+            <h3>Developer</h3>
+            <span class="date">Present</span>
+          </div>
+          <p class="org">Doctus Business Solutions</p>
         </li>
         <li>
-          <div class="row"><strong>Generative AI Prompt Engineering Intern</strong><span class="date">Oct 2025 – Apr 2026</span></div>
-          <p class="meta">Blackbucks Education, Hyderabad</p>
-          <p>Prompt engineering and AI interaction design to improve chatbot response quality.</p>
+          <div class="tl-head">
+            <h3>Generative AI Prompt Engineering Intern</h3>
+            <span class="date">Oct 2025 – Apr 2026</span>
+          </div>
+          <p class="org">Blackbucks Education · Hyderabad</p>
+          <p>Designed prompts and AI interactions to improve chatbot response quality and user experience.</p>
         </li>
         <li>
-          <div class="row"><strong>Generative AI with IBM Cloud Intern</strong><span class="date">Apr 2025 – Jul 2025</span></div>
-          <p class="meta">SmartBridge Educational Services, Hyderabad</p>
+          <div class="tl-head">
+            <h3>Generative AI with IBM Cloud Intern</h3>
+            <span class="date">Apr 2025 – Jul 2025</span>
+          </div>
+          <p class="org">SmartBridge Educational Services · Hyderabad</p>
           <p>Built and deployed AI-powered applications using IBM Cloud and Granite models.</p>
         </li>
         <li>
-          <div class="row"><strong>Machine Learning with Python Intern</strong><span class="date">May 2024 – Aug 2024</span></div>
-          <p class="meta">Talent Shine India, Visakhapatnam</p>
-          <p>Data preprocessing and analysis for machine learning models in Python.</p>
+          <div class="tl-head">
+            <h3>Machine Learning with Python Intern</h3>
+            <span class="date">May 2024 – Aug 2024</span>
+          </div>
+          <p class="org">Talent Shine India · Visakhapatnam</p>
+          <p>Worked on data preprocessing and analysis for machine learning models in Python.</p>
         </li>
-      </ul>
+      </ol>
     </section>
 
-    <section>
-      <h2>Projects</h2>
-      <ul class="list">
-        <li>
-          <strong>Emotion-Based Movie Recommendation System</strong>
-          <p>Deep learning system that detects a user's emotion and suggests movies to match.</p>
-        </li>
-        <li>
-          <strong>Smart SDLC</strong>
-          <p>AI assistant that automates each phase of development, from requirements and design to coding, testing and deployment.</p>
-        </li>
-        <li>
-          <strong>Perplexity-Style AI Search Assistant</strong>
-          <p>Retrieves relevant information and generates context-aware answers using LLMs and AI-powered search.</p>
-        </li>
-      </ul>
+    <!-- Projects -->
+    <section id="projects" class="section container reveal">
+      <h2 class="section-title">Featured projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Emotion-Based Movie Recommender</h3>
+          <p>Deep learning system that detects a user's emotion and recommends movies to match their mood.</p>
+          <ul class="tags"><li>Python</li><li>Deep Learning</li><li>Computer Vision</li></ul>
+        </article>
+        <article class="card">
+          <h3>Smart SDLC</h3>
+          <p>AI assistant that automates each phase of development: requirements, design, coding, testing and deployment.</p>
+          <ul class="tags"><li>Generative AI</li><li>IBM Granite</li><li>Automation</li></ul>
+        </article>
+        <article class="card">
+          <h3>AI Search Assistant</h3>
+          <p>Perplexity-style assistant that retrieves information and generates context-aware answers with LLMs.</p>
+          <ul class="tags"><li>LLMs</li><li>Retrieval</li><li>Python</li></ul>
+        </article>
+      </div>
+
+      <div class="repos-head">
+        <h3>Latest on GitHub</h3>
+        <a href="https://github.com/KodaliNavya-dev?tab=repositories" target="_blank" rel="noopener">See all →</a>
+      </div>
+      <div id="repos" class="repos" aria-live="polite">
+        <p class="muted">Loading repositories…</p>
+      </div>
     </section>
 
-    <section>
-      <h2>Skills</h2>
-      <p class="skills">Python · SQL · Generative AI · Prompt Engineering · Machine Learning · IBM Cloud</p>
+    <!-- Skills -->
+    <section id="skills" class="section container reveal">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Languages</h3>
+          <ul class="tags"><li>Python</li><li>SQL</li></ul>
+        </div>
+        <div>
+          <h3>AI &amp; ML</h3>
+          <ul class="tags"><li>Generative AI</li><li>Prompt Engineering</li><li>LLMs</li><li>Machine Learning</li><li>Deep Learning</li></ul>
+        </div>
+        <div>
+          <h3>Platforms &amp; tools</h3>
+          <ul class="tags"><li>IBM Cloud</li><li>Git &amp; GitHub</li><li>MS Office</li></ul>
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>Education</h2>
-      <div class="row"><strong>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</strong><span class="date">2022 – 2026</span></div>
-      <p class="meta">Chebrolu Engineering College, Andhra Pradesh · CGPA 8.60</p>
+    <!-- Education -->
+    <section id="education" class="section container reveal">
+      <h2 class="section-title">Education</h2>
+      <div class="edu">
+        <div>
+          <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+          <p class="org">Chebrolu Engineering College, Andhra Pradesh</p>
+        </div>
+        <div class="edu-side">
+          <span class="date">2022 – 2026</span>
+          <span class="grade">CGPA 8.60</span>
+        </div>
+      </div>
     </section>
 
-    <footer>© 2026 Navya Kodali</footer>
+    <!-- Contact -->
+    <section id="contact" class="section container reveal">
+      <div class="contact">
+        <h2>Let's work together</h2>
+        <p>I'm open to new opportunities and collaborations. The fastest way to reach me is email.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:kodalinavya2005@gmail.com">kodalinavya2005@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/kodali-navya" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="container footer">
+    <span>© <span id="year">2026</span> Navya Kodali</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
